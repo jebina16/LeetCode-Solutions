@@ -1,6 +1,6 @@
 class Solution {
     public long maxProduct(int[] nums) {
-        long a = 0, b = 0;  // the largest and the second largest |x|
+        long a = 0, b = 0;
         for (int x : nums) {
             x = Math.abs(x);
             if (x > a) {
@@ -10,6 +10,6 @@ class Solution {
                 b = x;
             }
         }
-        return a * b * 100_000;
+        return a * b * 100000;
     }
 }
